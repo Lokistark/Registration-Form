@@ -31,4 +31,12 @@ To run this project locally:
    ```bash
    git clone https://github.com/Lokistark/Registration-Form.git
 
+## 🔗 Project Files & Source Code
+
+You can view the complete project files and source code on GitHub:
+
+Registartion-Form with Real-Time Validation https://lokistark.github.io/Registration-Form/
+
+Feel free to explore the HTML, Tailwind CSS styling, and page structure used in this multi-page website
+
    
