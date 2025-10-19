@@ -4,7 +4,7 @@ This project is a clean and responsive registration form built using **HTML**, *
 
 ## 📸 Preview
 
-![Project Screenshot](your-screenshot-url-here)
+![Project Screenshot](https://github.com/Lokistark/Registration-Form/blob/main/Screenshot%202025-10-19%20005332.png)
 
 ## ✨ Features
 
